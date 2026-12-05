@@ -38,3 +38,9 @@ The renderer uses a capped device pixel ratio and a low-power GPU preference to 
 - GitHub development profile: https://github.com/buildwithaiket
 
 LinkedIn and contact forms are intentionally not included.
+
+## Cloudflare Pages
+
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Root directory: `/`
