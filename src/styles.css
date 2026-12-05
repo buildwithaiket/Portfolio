@@ -55,6 +55,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   mask-composite: intersect;
 }
 .scene-canvas canvas { display: block; outline: none; }
+.scene-fallback { width: 100%; height: 100%; background: radial-gradient(ellipse at 55% 48%, rgba(124,58,237,.23), transparent 48%), radial-gradient(ellipse at 72% 62%, rgba(8,145,178,.12), transparent 35%); }
 
 .site-header {
   height: 88px;
