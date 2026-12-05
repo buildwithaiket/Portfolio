@@ -238,6 +238,7 @@ export default function Scene() {
   return (
     <div className="scene-canvas" aria-hidden="true">
       <Canvas
+        fallback={<div className="scene-fallback" />}
         camera={{ position: [0, 0, 8.5], fov: 38 }}
         dpr={[1, 1.35]}
         gl={{ alpha: false, antialias: true, powerPreference: 'low-power' }}
