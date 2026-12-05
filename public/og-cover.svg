@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080D"/>
+      <stop offset="1" stop-color="#151024"/>
+    </linearGradient>
+    <linearGradient id="word" x1="105" y1="350" x2="690" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".62" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(300 0 0 300 930 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g opacity=".14" stroke="#A78BFA">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200"/>
+    <path d="M80 0V630M160 0V630M240 0V630M320 0V630M400 0V630M480 0V630M560 0V630M640 0V630M720 0V630M800 0V630M880 0V630M960 0V630M1040 0V630M1120 0V630"/>
+  </g>
+  <g transform="translate(890 315)" stroke-linecap="round">
+    <circle r="145" stroke="#8B5CF6" stroke-opacity=".7" stroke-width="2"/>
+    <ellipse rx="220" ry="75" transform="rotate(-35)" stroke="#A78BFA" stroke-opacity=".8" stroke-width="2"/>
+    <ellipse rx="220" ry="75" transform="rotate(55)" stroke="#67E8F9" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M0-92 80-45 80 45 0 92-80 45-80-45 0-92Z" fill="#1B1530" stroke="#C4B5FD" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M0-92V92M-80-45 80 45M80-45-80 45" stroke="#A78BFA" stroke-opacity=".32"/>
+    <circle r="6" fill="#67E8F9"/>
+  </g>
+  <text x="100" y="116" fill="#B9A5F5" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">buildwithAniket</text>
+  <text x="96" y="292" fill="#F4F1FB" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-3">I build beyond</text>
+  <text x="96" y="370" fill="url(#word)" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-3">the boundaries</text>
+  <text x="96" y="448" fill="#F4F1FB" font-family="Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-3">of software.</text>
+  <text x="100" y="520" fill="#A5A0B2" font-family="Arial,sans-serif" font-size="18">Software Developer  ·  Digital Product Builder</text>
+  <path d="M100 558H250" stroke="#8B5CF6" stroke-width="2"/>
+</svg>
